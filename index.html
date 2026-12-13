@@ -1,1 +1,18 @@
-: <h1>Habari Dunia!</h1>
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MK App</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#14503f">
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</head>
+<body>
+  <h1>Habari Dunia!</h1>
+</body>
+</html>
